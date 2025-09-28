@@ -1,2 +1,2 @@
-# python-lib-template
-Template for Python libraries with src-layout + pyproject.toml.
+# ai_dev_lib
+Library for ai development.
